@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/shootercalc
+shootercalc.so
+shootercalc.dylib
+shootercalc.dll
+shootercalc.a
+shootercalc.lib
+shootercalc-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
