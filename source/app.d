@@ -45,9 +45,9 @@ struct Calculation
         auto finalYVelocity = result.yVelocity + G * result.time;
         auto finalTheta = atan(finalYVelocity / result.xVelocity);
         // checks
-        enforce(finalY - yDistance < 0.00001, i"Y distance calculation incorrect, expected $(yDistance), calculated $(finalY)".text);
-        enforce(finalX - xDistance < 0.00001, i"X distance calculation incorrect, expected $(xDistance), calculated $(finalX)".text);
-        enforce(finalTheta - theta < 0.00001, i"Final theta calculation incorrect, expected $(theta), calculated $(finalTheta)".text);
+        enforce(abs(finalY - yDistance) < 0.00001, i"Y distance calculation incorrect, expected $(yDistance), calculated $(finalY)".text);
+        enforce(abs(finalX - xDistance) < 0.00001, i"X distance calculation incorrect, expected $(xDistance), calculated $(finalX)".text);
+        enforce(abs(finalTheta - theta) < 0.00001, i"Final theta calculation incorrect, expected $(theta), calculated $(finalTheta)".text);
     }
 }
 
